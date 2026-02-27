@@ -27,6 +27,20 @@ npm test
 
 Yes, we wrote tests. Yes, one of them verifies that the excuse database "should not accidentally contain actual work tasks." We take quality seriously here. The excuses? Less so.
 
+### Coverage Report
+
+67 tests across 4 files. More tests than a hospital. Less purpose than a screen door on a submarine.
+
+| File | Stmts | Branch | Funcs | Lines | Status |
+|------|------:|-------:|------:|------:|--------|
+| **All files** | 97.67% | 94.73% | 100% | 97.36% | Unreasonably thorough |
+| shuffle.js | 100% | 100% | 100% | 100% | Fisher and Yates would be confused but proud |
+| message.js | 100% | 100% | 100% | 100% | 100% coverage for string concatenation. Peak engineering. |
+| wheel-math.js | 100% | 100% | 100% | 100% | Isaac Newton didn't die for this |
+| excuses.js | 90.9% | 50% | 100% | 90.9% | The excuses have more coverage than most startups |
+
+> The missing 2.33% is in `excuses.js` and we're choosing to believe it's on a personal day.
+
 ## License
 
 MIT — Use these excuses at your own risk. Management is not liable.
