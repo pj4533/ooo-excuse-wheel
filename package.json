@@ -1,0 +1,26 @@
+{
+  "name": "ooo-excuse-wheel",
+  "version": "1.0.0",
+  "description": "An enterprise-grade, mission-critical excuse generation platform that absolutely nobody asked for",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run --coverage",
+    "test:watch": "vitest",
+    "test:ui": "vitest --ui"
+  },
+  "keywords": [
+    "ooo",
+    "excuses",
+    "over-engineered",
+    "why"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.0.18",
+    "vite": "^7.3.1",
+    "vitest": "^4.0.18"
+  }
+}
